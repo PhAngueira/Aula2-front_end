@@ -1,0 +1,30 @@
+a{
+    font-family: Roboto, Arial, sans-serif;
+    font-size:18px;
+    font-weight: 700;/*grosura da fonte*/
+    color:black;
+    /*text-decoration: underline;*/
+    /*text-decoration: overline;*/
+    /*text-decoration: 2px line-through;*/
+    text-decoration: none;
+    /*text-decoration: lowercase;*/
+    /*text-decoration: capitalize;*/
+    text-transform: uppercase;
+}
+
+p{
+    text-align: justify; /*escrever em toda a dimeção da pagina de ponta a ponta*/
+    text-indent:40px; /*paragrafo*/
+    line-height: 30px; /*grosura entre uma linha e outra*/
+    letter-spacing: 2px; /*espaçamento entre letra*/
+    word-spacing: 5px; /*espaçamento entre palavras*/
+    font-family: Roboto, Arial, sans-serif;
+    font-size:18px;
+    font-weight: 700;
+    color:#ed145b;
+    
+}
+
+h2{
+    text-shadow: 2px 2px 3px #ed145b;
+}
